@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shagota | CSE Undergrad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #0f172a;
+        color: #f1f5f9;
+        padding-top: 80px; /* Space for fixed nav */
+      }
+      .section-card {
+        background-color: #1e293b;
+        border: 1px solid #334155;
+        padding: 2rem;
+        border-radius: 1rem;
+      }
+      .nav-link:hover {
+        color: #818cf8;
+        transition: 0.3s;
+      }
+    </style>
+  </head>
+  <body class="p-6 md:p-12 lg:p-24">
+    <nav
+      class="fixed top-0 left-0 w-full bg-slate-900/80 backdrop-blur-md border-b border-slate-800 z-50 px-6 py-4"
+    >
+      <div class="max-w-3xl mx-auto flex justify-between items-center">
+        <a
+          href="/"
+          class="text-indigo-400 font-bold text-lg flex items-center gap-2 nav-link"
+        >
+          <span></span> Home
+        </a>
+        <div class="cursor-pointer text-slate-400 hover:text-white text-2xl">
+          <i class="fas fa-ellipsis-h"></i>
+        </div>
+      </div>
+    </nav>
+
+    <div class="max-w-3xl mx-auto space-y-12">
+      <header class="text-center">
+        <h1 class="text-5xl font-bold text-indigo-400 mb-2">Shagota Lagno</h1>
+        <p class="text-2xl text-slate-400 font-light tracking-wide">
+          CSE Undergrad
+        </p>
+      </header>
+
+      <main class="space-y-8">
+        <section class="section-card">
+          <h2
+            class="text-xl font-bold mb-4 text-indigo-300 uppercase tracking-widest"
+          >
+            My Skills
+          </h2>
+          <div class="flex flex-wrap gap-3">
+            <span
+              class="bg-indigo-900/50 border border-indigo-700 px-3 py-1 rounded-full text-sm"
+              >Java</span
+            >
+            <span
+              class="bg-indigo-900/50 border border-indigo-700 px-3 py-1 rounded-full text-sm"
+              >MongoDB</span
+            >
+            <span
+              class="bg-indigo-900/50 border border-indigo-700 px-3 py-1 rounded-full text-sm"
+              >Python</span
+            >
+            <span
+              class="bg-indigo-900/50 border border-indigo-700 px-3 py-1 rounded-full text-sm"
+              >HTML</span
+            >
+            <span
+              class="bg-indigo-900/50 border border-indigo-700 px-3 py-1 rounded-full text-sm"
+              >CSS</span
+            >
+            <span
+              class="bg-indigo-900/50 border border-indigo-700 px-3 py-1 rounded-full text-sm"
+              >Basic Problem Solving</span
+            >
+          </div>
+        </section>
+
+        <section class="section-card">
+          <h2
+            class="text-xl font-bold mb-4 text-amber-300 uppercase tracking-widest"
+          >
+            Projects
+          </h2>
+          <div class="space-y-4">
+            <div class="border-l-2 border-amber-500 pl-4">
+              <h3 class="font-bold text-white">Portfolio Website</h3>
+              <p class="text-sm text-slate-400">
+                Personal site built with CSS to showcase skills and interests.
+              </p>
+            </div>
+            <div class="border-l-2 border-slate-700 pl-4">
+              <h3 class="font-bold text-white italic">Upcoming Project...</h3>
+              <p class="text-sm text-slate-500">
+                Working on a Java-based management system.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-card">
+          <h2
+            class="text-xl font-bold mb-4 text-emerald-300 uppercase tracking-widest"
+          >
+            Goals
+          </h2>
+          <p class="text-lg text-slate-300 leading-relaxed">
+            I am excited to learn more. I want to dive deep into
+            <span class="text-white font-semibold"
+              >Artificial Intelligence (AI)</span
+            >,
+            <span class="text-white font-semibold">Machine Learning (ML)</span>,
+            and the fundamentals of
+            <span class="text-white font-semibold">Cyber Security</span>.
+          </p>
+        </section>
+
+        <section class="section-card">
+          <h2
+            class="text-xl font-bold mb-4 text-pink-300 uppercase tracking-widest"
+          >
+            Beyond the Code
+          </h2>
+          <p class="text-lg text-slate-300 leading-relaxed">
+            When I'm not studying, I enjoy:
+          </p>
+          <ul class="mt-2 space-y-2 text-slate-400">
+            <li class="flex items-center">
+              <span class="mr-2">🧩</span> Solving Sudoku
+            </li>
+            <li class="flex items-center">
+              <span class="mr-2">🎮</span> Playing Games
+            </li>
+            <li class="flex items-center">
+              <span class="mr-2">🎨</span> Drawing & Painting
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="text-center space-y-6 pt-8 border-t border-slate-800">
+        <div class="flex justify-center gap-8 text-2xl">
+          <a
+            href="https://www.instagram.com/l_agno_/"
+            target="_blank"
+            class="text-slate-400 hover:text-pink-500 transition-colors"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a
+            href="https://www.facebook.com/shagota.lagno"
+            target="_blank"
+            class="text-slate-400 hover:text-blue-600 transition-colors"
+          >
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a
+            href="https://github.com/Shagotalagno"
+            target="_blank"
+            class="text-slate-400 hover:text-white transition-colors"
+          >
+            <i class="fab fa-github"></i>
+          </a>
+          <a
+            href="mailto:shagota.lagno@g.bracu.ac.bd"
+            class="text-slate-400 hover:text-indigo-400 transition-colors"
+          >
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+        <p class="text-slate-500 text-sm italic">
+          &copy; 2025 Shagota | Built with HTML & CSS
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
